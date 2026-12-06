@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:remindocs_app/pages/login_page.dart';
 
 class OnboardingPage extends StatelessWidget {
   const new({super.key});
@@ -123,7 +124,10 @@ class OnboardingPage extends StatelessWidget {
                           ),
                         ),
                         onPressed: () {
-                          //todo
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (context) => const LoginPage()),
+                          );
                         },
                         child: const Text('Log In', style: TextStyle(fontSize: 18)),
                       ),
