@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:remindocs_app/pages/signup_page.dart';
 
 class LoginPage extends StatefulWidget {
   const new({super.key});
@@ -252,7 +253,10 @@ class _LoginPageState extends State<LoginPage> {
                             ),
                             GestureDetector(
                               onTap: () {
-                                //todo, opening sign up page
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(builder: (context) => const SignUpPage()),
+                                );
                               },
                               child: const Text(
                                 'Sign up',
