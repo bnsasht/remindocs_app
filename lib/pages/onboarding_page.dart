@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:remindocs_app/pages/login_page.dart';
+import 'package:remindocs_app/pages/signup_page.dart';
 
 class OnboardingPage extends StatelessWidget {
   const new({super.key});
@@ -95,7 +96,10 @@ class OnboardingPage extends StatelessWidget {
                           ),
                         ),
                         onPressed: () {
-                          //todo
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (context) => const SignUpPage()),
+                          );
                         },
                         child: const Row(
                           mainAxisAlignment: MainAxisAlignment.center,
