@@ -1,6 +1,7 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:remindocs_app/pages/onboarding_page.dart';
+import 'package:remindocs_app/pages/onboarding_first_page.dart';
+import 'package:remindocs_app/constants/app_colors.dart';
 
 class SplashPage extends StatefulWidget {
   const new({super.key});
@@ -17,7 +18,7 @@ class _SplashPageState extends State<SplashPage> {
       if(!mounted) return;
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const OnboardingPage()),
+        MaterialPageRoute(builder: (context) => const OnboardingFirstPage()),
         );
     });
   }
@@ -25,7 +26,7 @@ class _SplashPageState extends State<SplashPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFEDF3FE),
+      backgroundColor: AppColors.background,
       body: Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -37,7 +38,7 @@ class _SplashPageState extends State<SplashPage> {
               height: 28,
               child: CircularProgressIndicator(
                 strokeWidth: 3,
-                color: Color(0xFF2563EB),
+                color: AppColors.primaryBlue,
               ),
             ),
           ],
