@@ -9,4 +9,7 @@ class AppColors {
   static const Color bodyText = Color(0xFF2B3A55);
   static const Color lightBlue = Color(0xFFDCEBFA);
   static const Color gradientEnd = Color(0xFF3F64A8);
+  static const Color fieldFill = Color(0xFFF4F7FC);
+  static const Color fieldBorder = Color(0xFFE2E8F0);
+  static const Color hint = Color(0xFF94A3B8);
 }
