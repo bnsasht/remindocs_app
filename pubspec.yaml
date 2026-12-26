@@ -78,11 +78,35 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
-  #       - asset: fonts/Schyler-Italic.ttf
+  fonts:
+    - family: Inter Bold
+      fonts:
+        - asset: assets/fonts/Inter_18pt-Bold.ttf
+    - family: Inter Regular
+      fonts:
+        - asset: assets/fonts/Inter_18pt-Regular.ttf
+    - family: Inter SemiBold
+      fonts:
+        - asset: assets/fonts/Inter_18pt-SemiBold.ttf
+    - family: Manrope Bold
+      fonts:
+        - asset: assets/fonts/Manrope-Bold.ttf
+    - family: Manrope ExtraBold
+      fonts:
+        - asset: assets/fonts/Manrope-ExtraBold.ttf
+    - family: Manrope SemiBold
+      fonts:
+        - asset: assets/fonts/Manrope-SemiBold.ttf
+    - family: Poppins Bold
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+    - family: Poppins Medium
+      fonts:
+        - asset: assets/fonts/Poppins-Medium.ttf
+    - family: Poppins SemiBold
+      fonts:
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+        
   #         style: italic
   #   - family: Trajan Pro
   #     fonts:
