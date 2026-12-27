@@ -12,4 +12,6 @@ class AppColors {
   static const Color fieldFill = Color(0xFFF4F7FC);
   static const Color fieldBorder = Color(0xFFE2E8F0);
   static const Color hint = Color(0xFF94A3B8);
+  static const Color dateChipBg = Color(0xFFFDF1E3);
+  static const Color dateChipText = Color(0xFFB26A1B);
 }
