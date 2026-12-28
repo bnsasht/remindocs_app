@@ -35,14 +35,10 @@ class OnboardingFirstPage extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 48),
-                    const Text(
+                    Text(
                       'All your documents,\none place',
                       textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 28,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.darkNavy,
-                      ),
+                      style: Theme.of(context).textTheme.headlineMedium,
                     ),
                     const SizedBox(height: 16),
                     const Text(
