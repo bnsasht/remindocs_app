@@ -74,24 +74,16 @@ class _LoginPageState extends State<LoginPage> {
                     children: [
                       Image.asset('assets/images/logo.png', width: 36),
                       const SizedBox(width: 10),
-                      const Text(
+                      Text(
                         'Remindocs',
-                        style: TextStyle(
-                          fontSize: 22,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.primaryBlue,
-                        ),
+                        style: Theme.of(context).textTheme.headlineSmall,
                       ),
                     ],
                   ),
                   const SizedBox(height: 14),
-                  const Text(
+                  Text(
                     'Never miss a due.\nNever miss a renewal.',
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w500,
-                      color: AppColors.darkNavy,
-                    ),
+                    style: Theme.of(context).textTheme.titleSmall,
                   ),
                 ],
               ),
@@ -116,13 +108,9 @@ class _LoginPageState extends State<LoginPage> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const Text(
+                      Text(
                         'Welcome back',
-                        style: TextStyle(
-                          fontSize: 28,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.darkNavy,
-                        ),
+                        style: Theme.of(context).textTheme.headlineMedium,
                       ),
                       const SizedBox(height: 24),
 
@@ -153,13 +141,9 @@ class _LoginPageState extends State<LoginPage> {
                           onTap: () {
                             //todo for forgot password thing
                           },
-                          child: const Text(
+                          child: Text(
                             'Forgot password?',
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.bold,
-                              color: AppColors.primaryBlue,
-                            ),
+                            style: Theme.of(context).textTheme.labelMedium,
                           ),
                         ),
                       ),
@@ -190,13 +174,9 @@ class _LoginPageState extends State<LoginPage> {
                                   ),
                                 );
                               },
-                              child: const Text(
+                              child: Text(
                                 'Sign up',
-                                style: TextStyle(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.bold,
-                                  color: AppColors.primaryBlue,
-                                ),
+                                style: Theme.of(context).textTheme.labelMedium,
                               ),
                             ),
                           ],

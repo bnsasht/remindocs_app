@@ -79,24 +79,16 @@ class _SignUpPageState extends State<SignUpPage> {
                     children: [
                       Image.asset('assets/images/logo.png', width: 36),
                       const SizedBox(width: 10),
-                      const Text(
+                      Text(
                         'Remindocs',
-                        style: TextStyle(
-                          fontSize: 22,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.primaryBlue,
-                        ),
+                        style: Theme.of(context).textTheme.headlineSmall,
                       ),
                     ],
                   ),
                   const SizedBox(height: 14),
-                  const Text(
+                  Text(
                     'Never miss a due.\nNever miss a renewal.',
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w500,
-                      color: AppColors.darkNavy,
-                    ),
+                    style: Theme.of(context).textTheme.titleSmall,
                   ),
                 ],
               ),
@@ -121,24 +113,20 @@ class _SignUpPageState extends State<SignUpPage> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const Text(
+                      Text(
                         'Create your account',
-                        style: TextStyle(
-                          fontSize: 28,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.darkNavy,
-                        ),
+                        style: Theme.of(context).textTheme.headlineMedium,
                       ),
                       const SizedBox(height: 24),
 
                       // name
-                     MyTextFormFiledWidget(
-                      controller: _nameController,
-                      labelText: 'Your name',
-                      hintText: 'First and last name',
-                      errorText: 'Please enter your name',
-                      keyboardType: TextInputType.name,
-                     ),
+                      MyTextFormFiledWidget(
+                        controller: _nameController,
+                        labelText: 'Your name',
+                        hintText: 'First and last name',
+                        errorText: 'Please enter your name',
+                        keyboardType: TextInputType.name,
+                      ),
                       gap,
 
                       // email
@@ -197,13 +185,9 @@ class _SignUpPageState extends State<SignUpPage> {
                                   ),
                                 );
                               },
-                              child: const Text(
+                              child: Text(
                                 'Log in',
-                                style: TextStyle(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.bold,
-                                  color: AppColors.primaryBlue,
-                                ),
+                                style: Theme.of(context).textTheme.labelMedium,
                               ),
                             ),
                           ],

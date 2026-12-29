@@ -47,13 +47,12 @@ class OnboardingThirdPage extends StatelessWidget {
                               AppColors.gradientEnd,
                             ],
                           ).createShader(bounds),
-                          child: const Text(
+                          child: Text(
                             'Remindocs',
-                            style: TextStyle(
-                              fontSize: 22,
-                              fontWeight: FontWeight.w800,
-                              color: Colors.white,
-                            ),
+                            style: Theme.of(context)
+                                .textTheme
+                                .headlineSmall
+                                ?.copyWith(color: Colors.white),
                           ),
                         ),
                       ],
@@ -61,13 +60,9 @@ class OnboardingThirdPage extends StatelessWidget {
 
                     // some gap and then the headline
                     const SizedBox(height: 48),
-                    const Text(
+                    Text(
                       'Never miss a due.\nNever miss a renewal.',
-                      style: TextStyle(
-                        fontSize: 30,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.darkNavy,
-                      ),
+                      style: Theme.of(context).textTheme.headlineLarge,
                     ),
 
                     //more lines
@@ -90,8 +85,6 @@ class OnboardingThirdPage extends StatelessWidget {
                       height: 54,
                       child: ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: AppColors.primaryBlue,
-                          foregroundColor: Colors.white,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(30),
                           ),
@@ -105,7 +98,7 @@ class OnboardingThirdPage extends StatelessWidget {
                         child: const Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            Text('Get started', style: TextStyle(fontSize: 18)),
+                            Text('Get started'),
                             SizedBox(width: 8),
                             Icon(Icons.arrow_forward),
                           ],
@@ -122,8 +115,6 @@ class OnboardingThirdPage extends StatelessWidget {
                       child: OutlinedButton(
                         style: OutlinedButton.styleFrom(
                           backgroundColor: AppColors.lightBlue,
-                          foregroundColor: AppColors.darkNavy,
-                          side: const BorderSide(color: AppColors.primaryBlue, width: 1.5),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(30),
                           ),
@@ -134,7 +125,7 @@ class OnboardingThirdPage extends StatelessWidget {
                             MaterialPageRoute(builder: (context) => const LoginPage()),
                           );
                         },
-                        child: const Text('Log In', style: TextStyle(fontSize: 18)),
+                        child: const Text('Log In'),
                       ),
                     ),
                   ],
